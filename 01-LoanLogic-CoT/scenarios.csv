@@ -1,0 +1,17 @@
+draw_cr,metric,ratio_x,operator,limit_x,check
+0,Current ratio,1.26531,>=,1.25,PASS
+0,DSCR,1.52113,>=,1.30,PASS
+0,Debt / EBITDA,1.85185,<=,3.50,PASS
+0,Interest coverage,3.48387,>=,2.50,PASS
+2.40,Current ratio,,>=,1.25,UNKNOWN
+2.40,DSCR,1.30120,>=,1.30,PASS
+2.40,Debt / EBITDA,2.96296,<=,3.50,PASS
+2.40,Interest coverage,2.51163,>=,2.50,PASS
+2.42,Current ratio,,>=,1.25,UNKNOWN
+2.42,DSCR,1.29964,>=,1.30,FAIL
+2.42,Debt / EBITDA,2.97222,<=,3.50,PASS
+2.42,Interest coverage,2.50580,>=,2.50,PASS
+2.50,Current ratio,,>=,1.25,UNKNOWN
+2.50,DSCR,1.29341,>=,1.30,FAIL
+2.50,Debt / EBITDA,3.00926,<=,3.50,PASS
+2.50,Interest coverage,2.48276,>=,2.50,FAIL
